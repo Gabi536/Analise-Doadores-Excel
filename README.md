@@ -1,6 +1,3 @@
-# Analise-Doadores-Excel
-Planilha em Excel para análise e consulta de dados de doadores de sangue por estado e região do Brasil.
-
 # Análise de Doadores de Sangue
 Projeto desenvolvido em Excel para organização, consulta e filtragem de dados de doadores de sangue por estado e região do Brasil.
 
